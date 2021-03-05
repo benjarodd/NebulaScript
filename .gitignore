@@ -1,0 +1,16 @@
+# Local environments
+.venv/
+.env
+*.local
+
+# Logs and caches
+logs/
+*.log
+.cache/
+
+# IDE/project files
+.idea/
+*.iml
+
+# Project scripts
+AGENTS.md
