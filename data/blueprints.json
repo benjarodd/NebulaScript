@@ -1,0 +1,20 @@
+[
+  {
+    "label": "Weekender Journal",
+    "domain": "micro SaaS",
+    "hook": "collects insights after a coding sprint",
+    "skills": ["note-taking", "stationary automation"]
+  },
+  {
+    "label": "Composable Wallet Bot",
+    "domain": "composable DeFi tools",
+    "hook": "shares digestible swaps for learning",
+    "skills": ["wallet events", "scripted flows"]
+  },
+  {
+    "label": "Edge AI Assistant",
+    "domain": "edge AI helpers",
+    "hook": "captures micro machine-learning experiments",
+    "skills": ["observability", "mini experiments"]
+  }
+]
