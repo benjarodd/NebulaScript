@@ -4,7 +4,9 @@ from __future__ import annotations
 
 import argparse
 from pathlib import Path
+from typing import Sequence
 
+from .blueprints import sample_blueprint
 from .core import IdeaDeck
 
 
@@ -25,6 +27,16 @@ def build_parser() -> argparse.ArgumentParser:
         help="override the default journal path",
         default=Path("journal.md"),
     )
+
+    blueprint = subparsers.add_parser(
+        "blueprint", help="inspect one of the stored idea blueprints"
+    )
+    blueprint.add_argument(
+        "--source",
+        type=Path,
+        default=Path("data/blueprints.json"),
+        help="path to the blueprint definitions",
+    )
     return parser
 
 
@@ -42,6 +54,10 @@ def main(argv: Sequence[str] | None = None) -> None:
         deck = IdeaDeck(owner="benjarodd", journal_path=journal_path)
         deck.record_note(args.entry, mood=args.mood)
         print(f"Appended note to {journal_path}")
+        return
+
+    if args.command == "blueprint":
+        print(sample_blueprint(args.source))
         return
 
     parser.print_help()
