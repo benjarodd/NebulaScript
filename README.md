@@ -13,3 +13,7 @@ AuroraPrompt is a solo-side CLI that keeps a log of micro project ideas, sketche
 3. Use `python -m auroraprompt.cli log "Notes"` to append to the journal.
 
 Everything is designed to be lean so it mimics how a hobbyist would capture bursts of inspiration during spare evenings and weekends.
+
+## Documentation
+
+- `docs/usage.md` expands on each CLI command and shows how to rely on the journal/blueprint helpers.
