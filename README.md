@@ -19,3 +19,5 @@ Everything is designed to be lean so it mimics how a hobbyist would capture burs
 - `docs/usage.md` expands on each CLI command and shows how to rely on the journal/blueprint helpers.
 - `examples/journal_sample.md` walks through how the journal file can chronicle a weekend experiment.
 - `scripts/session_writer.py` glues prompt + log calls to show how a session looks in code.
+- `docs/roadmap.md` lists the next few mini-features worth sketching.
+- `notes/session_notes.md` keeps a few raw snippets about evening tinkering and future hooks.
